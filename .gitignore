@@ -1,0 +1,14 @@
+# Only explicitly reviewed top-level files are eligible for staging.
+# Add an exception here when intentionally adding new project files.
+/*
+!/.gitignore
+!/README.md
+!/BUILD.md
+!/NoteSorter.swift
+!/Icon.swift
+!/Info.plist
+!/notes.py
+!/build.sh
+!/test.sh
+!/TestDeck.swift
+!/test_notes.py
